@@ -32,6 +32,8 @@ Toshi Studio（以下「当開発者」）は、「ロッカー泥棒バスタ�
     <li>加速度センサー等による端末の傾き・動き</li>
     <li>充電ケーブルの接続状態</li>
     <li>警報の猶予中・鳴動中の音量（＋）ボタンの操作（緊急停止機能のため。押した回数の判定にのみ使い、記録しません）</li>
+    <li>通話の状態（着信中・通話中かどうか）。着信に出たときや通話を始めたときに、警戒を自動で解除するために使います。電話番号や通話の内容は取得しません</li>
+    <li>画面の点灯・ロックの状態、および本アプリを表示しているかどうか。警戒中に他のアプリが開かれたとき、誤作動を防ぐために警戒を自動で解除するために使います。どのアプリを開いたかは取得しません</li>
 </ul>
 <p>
 また、次の情報を端末内に保存します。
@@ -142,6 +144,8 @@ For its anti-theft alarm features, the App uses the following information. It is
     <li>Device motion and tilt (e.g. accelerometer)</li>
     <li>Charging cable connection status</li>
     <li>Volume Up button presses during the alarm countdown or while the alarm is sounding (for the emergency stop feature; used only to count presses and not recorded)</li>
+    <li>Call state (whether a call is ringing or in progress), used to stop guarding automatically when you answer or start a call. The App does not access phone numbers or call content</li>
+    <li>Whether the screen is on or locked, and whether the App is being displayed, used to stop guarding automatically to prevent false alarms when another app is opened while guarding. The App does not detect which app was opened</li>
 </ul>
 <p>
 The App also stores the following on your device:
